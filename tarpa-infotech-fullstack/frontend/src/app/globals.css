@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-primary: #070709;
+  --bg-secondary: #0E0E12;
+  --bg-card: #121217;
+  --text-primary: #F5F5F7;
+  --text-secondary: #A1A1AA;
+  --accent: #FF4D1C;
+  --border-color: rgba(255, 255, 255, 0.08);
+}
+
+[data-theme="light"] {
+  --bg-primary: #FAFAFC;
+  --bg-secondary: #F1F1F5;
+  --bg-card: #FFFFFF;
+  --text-primary: #0D0D12;
+  --text-secondary: #4A4A55;
+  --accent: #FF4D1C;
+  --border-color: rgba(13, 13, 18, 0.09);
+}
+
+html {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  overflow-x: hidden;
+  transition: background-color 0.35s ease, color 0.35s ease;
+}
+
+.spotlight-card {
+  position: relative;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  --mouse-x: 50%;
+  --mouse-y: 50%;
+}
+
+.spotlight-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: radial-gradient(360px circle at var(--mouse-x) var(--mouse-y), rgba(255, 77, 28, 0.14), transparent 65%);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+}
+
+.spotlight-card:hover::before {
+  opacity: 1;
+}

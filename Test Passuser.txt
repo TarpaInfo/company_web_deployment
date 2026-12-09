@@ -1,0 +1,21 @@
+
+harineupane@tarpainfotech.com.np
+Ps: Mtnepal@2003#
+
+
+SELECT * FROM public.users
+ORDER BY id ASC 
+
+
+
+Tarpa Info New Site Backend User Password
+
+Us:	Sagar
+Ps:	SagarRabi
+
+
+
+
+
+For AI Agent(AI Company) solo
+https://github.com/msitarzewski/agency-agents

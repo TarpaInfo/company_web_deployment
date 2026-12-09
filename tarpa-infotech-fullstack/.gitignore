@@ -1,0 +1,22 @@
+# Python / Django
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.sqlite3
+db.sqlite3
+staticfiles/
+**/media/*
+!**/media/.gitkeep
+
+# Next.js / Node
+node_modules/
+.next/
+out/
+npm-debug.log*
+.DS_Store
+
+# Environment Secrets
+.env
+.env.*
+!.env.example
